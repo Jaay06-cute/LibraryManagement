@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Library.Data/Library.Data.csproj" Id="69e04c4f-7a07-41ce-a500-777f3e21e2ef" />
+  <Project Path="LibraryManagement/LibraryManagement.csproj" />
+</Solution>
